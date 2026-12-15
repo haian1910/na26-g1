@@ -1,0 +1,12 @@
+# Known-good set from gate 0 (B200, CUDA 13) + judge extras. Python 3.12.
+torch==2.13.0
+vllm==0.27.1
+transformers==5.5.3
+tokenizers==0.22.2
+kernels>=0.12.0,<0.13
+protobuf>=7.36
+sentencepiece
+mistral_common
+pandas
+pyarrow
+huggingface_hub
