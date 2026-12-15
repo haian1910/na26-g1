@@ -1,4 +1,4 @@
-# na26-g1: how to run
+# NA_ARR_JAN: how to run
 
 Research job: data prep → teacher sampling → 6 small fine-tunes → generation → LLM-judge scoring.
 Everything (results, logs, checkpoints) uploads automatically to a private Hugging Face repo. You don't need to send anything back.
@@ -10,7 +10,7 @@ Everything (results, logs, checkpoints) uploads automatically to a private Huggi
 
 ## Run (3 commands)
 ```bash
-git clone <this repo> na26-g1 && cd na26-g1
+git clone https://github.com/haian1910/NA_ARR_JAN && cd NA_ARR_JAN
 bash setup.sh && source .venv/bin/activate   # one-time: creates .venv with pinned packages (~10 min)
 export HF_TOKEN=hf_xxx && bash run.sh       # whole job, ~3-5 h on 2×H200
 ```
