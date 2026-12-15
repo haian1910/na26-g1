@@ -6,7 +6,7 @@
 # (keep the same RUN_ID and work dir: RUN_ID=<id printed at start> bash run.sh).
 set -uo pipefail
 cd "$(dirname "$0")"
-export HF_REPO=${HF_REPO:-vuhaian/na26-runs}
+export HF_REPO=${HF_REPO:-haiancol/na26-runs}
 export RUN_ID=${RUN_ID:-gate1-$(date -u +%Y%m%d-%H%M)-$(git rev-parse --short HEAD 2>/dev/null || echo nogit)}
 export OUT=${OUT:-$PWD/out/$RUN_ID} WITH_CKPT=${WITH_CKPT:-1} SYNC_EVERY=${SYNC_EVERY:-900}
 export JOB_CMD="bash $PWD/pipeline.sh"
