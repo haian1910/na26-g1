@@ -1,0 +1,14 @@
+{
+ "model_dir": "/home/an/.cache/huggingface/hub/models--ByteDance--Ouro-2.6B/snapshots/1ed04250da1a9936042725d302e81c8fa2ab5abd",
+ "n": 49152,
+ "sha256_ids": "034e44e9378cf45e9a2047cb9e23c6fb23032ca59c70bb6dd2b56331b7edbeb2",
+ "len_nn": 60875.6484375,
+ "len_final": 60762.734375,
+ "knn_full_sort_rows": 0,
+ "nn_fallbacks": 36842,
+ "sweeps": 10,
+ "moves": 1728,
+ "sec_knn": 94.5,
+ "sec_nn": 3225.4,
+ "sec_2opt": 301.3
+}

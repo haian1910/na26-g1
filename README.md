@@ -1,5 +1,7 @@
 # NA_ARR_JAN: how to run
 
+> **New job (Dec 2026): the looped-LM job lives in [`looped/`](looped/README.md). Run it from that folder; it has its own setup.sh, run.sh and README.** The instructions below are for the earlier gate-1 job.
+
 Research job: data prep → teacher sampling → 6 small fine-tunes → generation → LLM-judge scoring.
 Everything (results, logs, checkpoints) uploads automatically to a private Hugging Face repo. You don't need to send anything back.
 

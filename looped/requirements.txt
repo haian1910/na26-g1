@@ -1,0 +1,13 @@
+# Operator-tested set from NA_ARR_JAN gate 1 (2x H200, CUDA 13) + safetensors. Ouro runs on looped/ouro_lite.py (torch only); vLLM is used only for the Mistral judge. Python 3.12.
+torch==2.13.0
+vllm==0.27.1
+transformers==5.5.3
+tokenizers==0.22.2
+kernels>=0.12.0,<0.13
+protobuf  # no pin: vllm 0.27.1 needs protobuf<7 (via nvidia-cutlass-dsl), so the former >=7.36 could not be installed
+sentencepiece
+mistral_common
+pandas
+pyarrow
+huggingface_hub
+safetensors
